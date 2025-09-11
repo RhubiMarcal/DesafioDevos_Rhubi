@@ -2,8 +2,8 @@ import styled from 'styled-components'
 
 export const ToggleContainer = styled.div`
   position: relative;
-  width: 80px;
-  height: 40px;
+  width: 70px;
+  height: 35px;
   border-radius: 50px;
   padding: 5px;
   cursor: pointer;
@@ -14,11 +14,11 @@ export const ToggleContainer = styled.div`
 export const ThumbWrapper = styled.div<{ isDark: boolean }>`
   position: absolute;
   top: 50%;
-  left: ${({ isDark }) => (isDark ? '45px' : '5px')};
+  left: ${({ isDark }) => (isDark ? '38px' : '8px')};
   transform: translateY(-40%);
-  width: 30px;
-  height: 30px;
-  transition: left 0.5s ease;
+  width: 25px;
+  height: 25px;
+  transition: left 0.6s ease;
   display: flex;
   align-items: center;
   justify-content: center;

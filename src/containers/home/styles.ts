@@ -10,22 +10,22 @@ export const HomeContainer = styled.section`
   text-align: left;
 
   img {
-    width: 60px;
-    height: 60px;
+    width: 45px;
+    height: 45px;
   }
   .title {
     display: flex;
-    gap: 20px;
+    gap: 10px;
   }
   h1 {
-    font-size: 48px;
+    font-size: 40px;
     color: ${({ theme }) => theme.title};
   }
 
   p {
-    margin-top: 50px;
-    max-width: 800px;
-    font-size: 20px;
+    margin-top: 40px;
+    max-width: 650px;
+    font-size: 16px;
     font-weight: bold;
     line-height: 1.6;
     color: ${({ theme }) => theme.title};

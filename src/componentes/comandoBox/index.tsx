@@ -28,7 +28,7 @@ const ComandoBox = ({ comando, descricao, exemplo }: Comando) => {
           <h3>{descricao}</h3>
         </div>
 
-        <div className="copiar">
+        <div className="ComandoCopiar">
           <h4>{comando}</h4>
           <button onClick={() => copiarTexto(comando)}>
             <img src={copiar} alt="copiar" />
@@ -40,7 +40,7 @@ const ComandoBox = ({ comando, descricao, exemplo }: Comando) => {
           <h3>Exemplo</h3>
         </div>
 
-        <div className="copiar">
+        <div className="ComandoCopiar">
           <h4>{exemplo}</h4>
           <button onClick={() => copiarTexto(exemplo)}>
             <img src={copiar} alt="copiar" />

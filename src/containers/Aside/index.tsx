@@ -24,24 +24,15 @@ const Aside = () => {
           alt="Logo"
         />
         <ul>
-          <li
-            className="ativado"
-            onClick={() => dispatch(ScreenActive('HOME'))}
-          >
+          <li onClick={() => dispatch(ScreenActive('HOME'))}>
             <img src={Isdark ? home : homewhite} alt="home" />
             <p>Home</p>
           </li>
-          <li
-            className="desativado"
-            onClick={() => dispatch(ScreenActive('GITHUB'))}
-          >
+          <li onClick={() => dispatch(ScreenActive('GITHUB'))}>
             <img src={Isdark ? githubIcon : githubwhite} alt="githubIcon" />
             <p>GitHub</p>
           </li>
-          <li
-            className="desativado"
-            onClick={() => dispatch(ScreenActive('LINUX'))}
-          >
+          <li onClick={() => dispatch(ScreenActive('LINUX'))}>
             <img src={Isdark ? linuxIcon : linuxwhite} alt="linuxIcon   " />
             <p>Linux</p>
           </li>

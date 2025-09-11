@@ -12,16 +12,16 @@ export const Modalcontainer = styled.div`
     color: ${({ theme }) => theme.title};
     font-family: 'Montserrat', sans-serif;
     gap: 20px;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
     h1 {
-      font-size: 48px;
+      font-size: 40px;
     }
     img {
-      width: 70px;
+      width: 60px;
     }
   }
   input {
-    padding: 15px;
+    padding: 10px;
     border: 1px solid ${({ theme }) => theme.input};
     font-size: 16afpx;
   }

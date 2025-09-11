@@ -19,21 +19,16 @@ export const Asidecontainer = styled.aside`
   gap: 30px;
 
   .logo {
-    width: 200px;
-    height: 68px;
-    margin: 30px 0 30px 0;
+    width: 160px;
+    height: 54px;
+    margin: 20px 0 20px 0;
   }
 
-  .Titulo {
-    font-size: 32px;
-    font-style: italic;
-    font-weight: lighter;
-  }
   ul {
-    font-size: 24px;
+    font-size: 20px;
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 10px;
 
     li {
       padding: 20px 140px 20px 20px;
@@ -48,8 +43,8 @@ export const Asidecontainer = styled.aside`
       }
 
       img {
-        width: 30xp;
-        height: 30px;
+        width: 26xp;
+        height: 26px;
       }
     }
   }

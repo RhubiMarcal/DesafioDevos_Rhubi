@@ -6,7 +6,7 @@ export const ComandoBoxcontainer = styled.div`
     color: ${({ theme }) => theme.white};
     display: flex;
     flex-direction: column;
-    padding: 30px;
+    padding: 20px;
     gap: 15px;
     border: 1px solid ${({ theme }) => theme.border};
 
@@ -22,22 +22,25 @@ export const ComandoBoxcontainer = styled.div`
     .titulo {
       display: flex;
       margin: 10px;
-      font-size: 20px;
+      font-size: 16px;
       font-family: Arial, Helvetica, sans-serif;
       img {
-        width: 25px;
-        height: 25px;
+        width: 15px;
+        height: 15px;
         align-self: center;
       }
     }
-    .copiar {
+    .ComandoCopiar {
       background-color: ${({ theme }) => theme.gray};
-      padding: 20px;
+      padding: 15px;
       font-family: Arial, Helvetica, sans-serif;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 20px;
+      font-size: 16px;
+      img {
+        width: 25px;
+      }
     }
     button {
       background-color: transparent;
